@@ -1,0 +1,6 @@
+{
+  "name": "RSU Hermina Kendari - Denah Hardware SIMRS",
+  "description": "Sistem interaktif pemetaan denah lokasi hardware, penandaan posisi perangkat real-time, manajemen spesifikasi perangkat Unit SIMRS RSU Hermina Kendari, serta fitur export laporan PDF resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
